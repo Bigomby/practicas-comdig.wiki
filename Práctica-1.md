@@ -45,7 +45,7 @@ sn = sqrt(E/L) * sn;
 Relación entre la energía entre una señal continua y discreta
 
 ```matlab
-gn = 1/sqrt(Tm) * gt
+gt = 1/sqrt(Tm) * gn
 ```
 
 
