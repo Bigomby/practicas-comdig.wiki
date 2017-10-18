@@ -1,6 +1,3 @@
-
-# Práctica 2
-
 ## Funciones y scripts
 
 Ambos son ficheros con extensión `.m`. Sin embargo:
